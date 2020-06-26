@@ -2,14 +2,14 @@ ICEEL is a diagnosed and distinguished the front stop internet and cell utility 
 
 **ICEEL Offers Front End Development Services & Solutions:**
 
-Front End Architecture &amp; Design
-Re-engineering Services
-Testing &amp; Performance Tuning
-Existing Site to Responsive Conversion
-UI / UX Development
-CMS &amp; eCommerce Theming Services
-Custom JavaScript Based Solutions
-Hire Front-End Developers
+* Front End Architecture &amp; Design
+* Re-engineering Services
+* Testing &amp; Performance Tuning
+* Existing Site to Responsive Conversion
+* UI / UX Development
+* CMS &amp; eCommerce Theming Services
+* Custom JavaScript Based Solutions
+* Hire Front-End Developers
 
 **Frontend Development with Utmost Professionalism!**
 With our intensive know-how and trip in Frontend Development, we create intuitive, interactive, and influential consumer interfaces based totally on the trendy applied sciences and modern-day enterprise trends.
