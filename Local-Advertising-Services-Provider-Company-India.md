@@ -1,7 +1,7 @@
 **What is Local Advertising and How Does it Work?**
 
 Getting started out with Local Services ads.
-With Local Services ads, you can promote your enterprise on Google and obtain leads at once from possible customers. These leads come in as telephone calls and messages despatched thru your Local Services ad. You can reply to messages, tune bookings, and control all your leads whenever on-line and thru the app (Android, iOS)
+With Local Services ads, you can promote your enterprise on Google and obtain leads at once from possible customers. These leads come in as telephone calls and messages despatched thru your [Local Services ad.](https://www.iceel.net/it-services/local-advertise-services-solutions-company.php). You can reply to messages, tune bookings, and control all your leads whenever on-line and thru the app (Android, iOS)
 
 **What is neighborhood marketing?**
 Local advertising and marketing is the approach of concentrated on audiences shut to the vicinity of enterprise with messages reflecting the nearby market.
