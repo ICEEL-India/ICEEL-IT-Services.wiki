@@ -14,9 +14,9 @@ Search Engine Optimization agencies assist to enlarge the fine of web sites thro
 
 
 [ICEEL](https://www.iceel.net/) at providing first solutions for web and app development, We provide below services for longterm relationship:
-Satisfaction guaranteed.
-On-Time Delivery.
-Award-winning services.
-24-7 customer support.
-Website Maintenance Support.
-[Import Export Management Courses](https://www.iceel.net/import-export-international-business-trade.php)
+* Satisfaction guaranteed.
+* On-Time Delivery.
+* Award-winning services.
+* 24-7 customer support.
+* Website Maintenance Support.
+* [Import Export Management Courses](https://www.iceel.net/import-export-international-business-trade.php)
