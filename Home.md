@@ -1,0 +1,3 @@
+We organized Export-Import Education Seminars in many cities pan India. We also take participate in International Trade Fairs. Please contact us for Best Import Export Management Training / Learning / Education as we are experts in International Business and International Trade Management, Customs Clearing & Freight Forwarding, Shipping & Logistics Management of Certificate | Diploma | Masters level. 
+
+iceel.net is an [IT Services](https://www.iceel.net/) and supports with maintenance solutions company providing logo designs, web designs, web development, mobile app development, template designs, theme implementation, SEO, SMO, PPC Services providers, ASO Consultant, digital marketing services, Javascript development, and many more services at an affordable cost.
